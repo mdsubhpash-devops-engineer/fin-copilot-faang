@@ -1,6 +1,5 @@
-streamlit
-pandas
-google-cloud-bigquery
-langchain-google-vertexai
-vertexai
-python-dotenv
+streamlit==1.36.0
+pandas==2.2.2
+scikit-learn==1.5.1
+fastapi==0.111.0
+uvicorn==0.30.1
